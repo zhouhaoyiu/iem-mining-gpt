@@ -209,8 +209,8 @@ importers:
         specifier: ^15.7.1
         version: 15.7.1(koa@3.3.0)(supports-color@10.2.2)
       '@lucide/vue':
-        specifier: 1.81.0
-        version: 1.81.0(vue@3.5.46(@typescript/typescript6@6.0.2))
+        specifier: 1.82.0
+        version: 1.82.0(vue@3.5.46(@typescript/typescript6@6.0.2))
       '@vueuse/core':
         specifier: ^15.1.0
         version: 15.1.0(vue@3.5.46(@typescript/typescript6@6.0.2))
@@ -523,8 +523,8 @@ packages:
     peerDependencies:
       koa: ^2.0.0 || ^3.0.0
 
-  '@lucide/vue@1.81.0':
-    resolution: {integrity: sha512-IVXQr5EgAJex9OQcEyTOH2KzLxWQ4mQ/3R6Y4fx58ApqwGHnQYFXmifYe9/rqLma6CWKMtq79SeBnQ8dE+s3YA==}
+  '@lucide/vue@1.82.0':
+    resolution: {integrity: sha512-Wd9UJqVTF1Q0RxEseQfD/46dBXLAgbRXdx1LI0XZTcoIWSAkjQRz7OC7b+fhl8t+tMwlH9U24WYLG6hX/zKO3Q==}
     peerDependencies:
       vue: '>=3.0.1'
 
@@ -3368,7 +3368,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@lucide/vue@1.81.0(vue@3.5.46(@typescript/typescript6@6.0.2))':
+  '@lucide/vue@1.82.0(vue@3.5.46(@typescript/typescript6@6.0.2))':
     dependencies:
       vue: 3.5.46(@typescript/typescript6@6.0.2)
 
