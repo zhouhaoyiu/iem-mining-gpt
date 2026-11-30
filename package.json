@@ -30,7 +30,7 @@
     "concurrently": "^10.0.7",
     "cors": "^2.8.6",
     "dompurify": "^3.5.0",
-    "element-plus": "2.14.8",
+    "element-plus": "2.14.9",
     "express": "^5.3.0",
     "glob": "^14.0.6",
     "koa": "^3.3.0",
