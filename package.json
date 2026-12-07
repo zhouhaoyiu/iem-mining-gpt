@@ -47,7 +47,7 @@
   "devDependencies": {
     "@iconify-json/ep": "^1.2.4",
     "@iconify-json/ri": "^1.2.10",
-    "@types/koa": "^3.0.3",
+    "@types/koa": "^3.0.4",
     "@types/koa-static": "^4.0.4",
     "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
