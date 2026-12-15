@@ -27,7 +27,7 @@
     "@lucide/vue": "1.87.0",
     "@vueuse/core": "^15.1.0",
     "axios": "^1.22.0",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "cors": "^2.8.6",
     "dompurify": "^3.5.1",
     "element-plus": "2.14.9",
