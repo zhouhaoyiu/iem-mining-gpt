@@ -16,7 +16,10 @@ test('blocks remote tracking media while keeping useful Markdown', () => {
   assert.match(html, /<table>/)
 })
 test('code remains escaped instead of executing HTML', () => {
-  const html = renderMarkdown('```html\n<script>alert(1)</script>\n```')
-  assert.match(html, /&lt;script&gt;/)
-  assert.doesNotMatch(html, /<script>/)
+  for (const source of ['<script>alert(1)</script>', '<ScRiPt type="module">alert(1)</ScRiPt>']) {
+    const html = renderMarkdown(['```html', source, '```'].join('\n'))
+    const fragment = JSDOM.fragment(html)
+    assert.equal(fragment.querySelector('script'), null)
+    assert.equal(fragment.querySelector('pre code')?.textContent.trimEnd(), source)
+  }
 })
