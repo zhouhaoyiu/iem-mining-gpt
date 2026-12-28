@@ -51,7 +51,7 @@
     "@types/koa-static": "^4.0.4",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.2",
     "jsdom": "^31.0.1",
     "oxlint": "1.96.0",
     "sass-embedded": "1.109.0",
