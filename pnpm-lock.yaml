@@ -227,8 +227,8 @@ importers:
         specifier: ^3.5.1
         version: 3.5.1
       element-plus:
-        specifier: 2.14.9
-        version: 2.14.9(vue@3.5.46(@typescript/typescript6@6.0.2))
+        specifier: 2.14.10
+        version: 2.14.10(vue@3.5.46(@typescript/typescript6@6.0.2))
       express:
         specifier: ^5.3.0
         version: 5.3.0(supports-color@11.0.0)
@@ -1744,8 +1744,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  element-plus@2.14.9:
-    resolution: {integrity: sha512-ugBD9sxCQNLNhqzQLB2xdtkqGAE395pJ/p8ck8wzKS490lAf6OfANOuZN3+n97fFA7DfTgn/8W+p74e9IIMUYQ==}
+  element-plus@2.14.10:
+    resolution: {integrity: sha512-L1a9UR+xlIWt0jnybHZhRAwT3aH8CXl3bl4GjIB0N4UmjZ6oTiQg65XkdnH2TRNAbjShK+gyoQAVqW4/oRikHA==}
     peerDependencies:
       vue: ^3.3.7
 
@@ -2975,8 +2975,8 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
-  vue-component-type-helpers@3.3.14:
-    resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
+  vue-component-type-helpers@3.4.4:
+    resolution: {integrity: sha512-+UnAbTiMIaUl9WftpaJo9AcoZFinI6WDFH095S/CaSlbcP/fuPtKWEfk3V62CiK07m/hz5ZwT+5GA2cn95Yn7g==}
 
   vue-pdf-embed@2.1.7:
     resolution: {integrity: sha512-hBtlTsqkAg93s8erZUCeVSFAqqfBtsLzpmS9NAiWOGQ5ZZa0FksGNgzSI79cvGJBkYqGPpNqIlazbImZnb/2wA==}
@@ -4347,7 +4347,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  element-plus@2.14.9(vue@3.5.46(@typescript/typescript6@6.0.2)):
+  element-plus@2.14.10(vue@3.5.46(@typescript/typescript6@6.0.2)):
     dependencies:
       '@ctrl/tinycolor': 4.3.2
       '@element-plus/icons-vue': 2.3.2(vue@3.5.46(@typescript/typescript6@6.0.2))
@@ -4364,7 +4364,7 @@ snapshots:
       memoize-one: 6.0.0
       normalize-wheel-es: 1.2.0
       vue: 3.5.46(@typescript/typescript6@6.0.2)
-      vue-component-type-helpers: 3.3.14
+      vue-component-type-helpers: 3.4.4
 
   emoji-regex@10.6.0: {}
 
@@ -5596,7 +5596,7 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-component-type-helpers@3.3.14: {}
+  vue-component-type-helpers@3.4.4: {}
 
   vue-pdf-embed@2.1.7(vue@3.5.46(@typescript/typescript6@6.0.2)):
     dependencies:
